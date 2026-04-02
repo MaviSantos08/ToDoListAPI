@@ -10,6 +10,6 @@
 
         public string PasswordHash { get; set; } = string.Empty;
 
-        public Icollection<Tarefa> Tarefa { get; set; } = new List<Tarefa>();
+        public ICollection<Tarefa> Tarefa { get; set; } = new List<Tarefa>();
     }
 }

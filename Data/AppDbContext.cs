@@ -18,8 +18,9 @@ namespace ToDoList.Data
             base.OnModelCreating(modelBuilder);
             modelBuilder.Entity<Tarefa>()
                 .HasOne(t => t.Usuario)
-                .WithMany(u => u.Tarefas)
+                .WithMany(u => u.Tarefa)
                 .HasForeignKey(t => t.UsuarioId)
                 .OnDelete(DeleteBehavior.Cascade);
         }
     }
+}
